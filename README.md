@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🌐 Networking — Concepts & Packet Tracer Labs
+# Networking — Concepts & Packet Tracer Labs
 
 ### A hands-on collection of Cisco Packet Tracer simulations covering core networking concepts
 
@@ -13,7 +13,7 @@
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 - [About](#-about)
 - [Files Overview](#-files-overview)
@@ -23,7 +23,7 @@
 
 ---
 
-## 🔍 About
+## About
 
 This repository is a **personal learning archive** of networking concepts implemented as Cisco Packet Tracer (`.pkt`) simulation files. Each file is a self-contained lab focused on one specific networking topic — from foundational concepts like subnetting and static routing, all the way to security-focused topics like AAA, ACL, and port security.
 
@@ -31,7 +31,7 @@ This repository is a **personal learning archive** of networking concepts implem
 
 ---
 
-## 📂 Files Overview
+## Files Overview
 
 ```
 Networking/
@@ -50,7 +50,7 @@ Networking/
 
 ---
 
-## 🗂 Topics Covered
+## Topics Covered
 
 | # | File | Topic | Category |
 |---|---|---|---|
@@ -67,7 +67,7 @@ Networking/
 
 ---
 
-## 🛠 How to Open
+## How to Open
 
 All files use the `.pkt` format — **Cisco Packet Tracer** is required to open them.
 
@@ -95,41 +95,41 @@ cd Networking
 
 ---
 
-## 📓 Lab Details
+## Lab Details
 
-### 1. 🔢 Subnetting
+### 1. Subnetting
 Covers both **VLSM (Variable Length Subnet Masking)** and **CIDR** subnetting. Includes network topology with multiple subnets, IP address allocation, and verification using `ping` between hosts.
 
-### 2. 🗺 Static Routing
+### 2. Static Routing
 Demonstrates how to manually configure routes on Cisco routers using the `ip route` command. Tests end-to-end connectivity across multiple networks without dynamic routing protocols.
 
-### 3. 🔄 RIP — Routing Information Protocol
+### 3. RIP — Routing Information Protocol
 Implements **RIPv2** dynamic routing across a multi-router topology. Shows automatic route propagation, convergence, and the limitations of distance-vector protocols.
 
-### 4. 🏷 VLAN
+### 4. VLAN
 Covers VLAN creation on Cisco switches, trunk port configuration, and **inter-VLAN routing** using a Layer 3 switch or router-on-a-stick setup. Demonstrates logical network segmentation.
 
-### 5. 📶 WLAN — Wireless LAN
+### 5. WLAN — Wireless LAN
 Sets up a wireless network with a Cisco access point, configures SSID and security (WPA2), and connects wireless clients to a wired LAN infrastructure.
 
-### 6. 🔐 Security Basics
+### 6. Security Basics
 Foundational lab covering essential device hardening — console/VTY passwords, `enable secret`, SSH configuration, and banner messages on Cisco IOS devices.
 
-### 7. 🔐 Security Basics (Extended)
+### 7. Security Basics (Extended)
 A follow-up security lab (`sec_basic.pkt`) extending the basics with additional configurations and scenarios to reinforce understanding of IOS security commands.
 
-### 8. 🔒 Port Security
+### 8. Port Security
 Configures **switchport security** to restrict access based on MAC addresses. Covers sticky MAC learning, maximum allowed devices, and violation modes (shutdown, restrict, protect).
 
-### 9. 📋 ACL — Access Control Lists
+### 9. ACL — Access Control Lists
 Implements both **Standard ACLs** (filter by source IP) and **Extended ACLs** (filter by source, destination, protocol, and port) to control traffic flow through the network.
 
-### 10. 🛡 AAA — Authentication, Authorization & Accounting
+### 10. AAA — Authentication, Authorization & Accounting
 Configures a **AAA framework** on a Cisco router/switch using local or RADIUS-based authentication. Demonstrates how to control who can access network devices and what they can do.
 
 ---
 
-## 📄 License
+## License
 
 This repository is for educational and reference purposes. Feel free to use, fork, and learn from it.
 
